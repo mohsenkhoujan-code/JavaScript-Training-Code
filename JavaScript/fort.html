@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #dicer{
+            width: 400px;
+            height: 500px;
+            margin: 5% auto 0;
+            box-shadow: 10px 13px 10px rgba(0,0,0,.2) ;
+            text-align: center;
+            background-color: #fbfbfb;
+            padding: 40px;
+
+        }
+        h1{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        #numb{
+            width: 70%;
+            height: 40px;
+            font-size: 25px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        #roll{
+            width: 100px;
+            height: 60px;
+            margin-top: 30px;
+            font-size: 25px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            background-color: #e2a8a8;
+            border: 2px;
+            margin-bottom: 30px;
+        }
+        #roll:active{
+            background-color: #ea8d8d;
+        }
+        #res{
+            overflow: scroll;
+            height: 290px;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="dicer">
+        <h1>Dice Roller</h1>
+        <input type="number" name="numb" id="numb"><br>
+        <button id="roll">Roll</button><br>
+        <div id="res">
+            NaN
+        </div>
+    </div>
+    <script src="fort.js"></script>
+</body>
+</html>

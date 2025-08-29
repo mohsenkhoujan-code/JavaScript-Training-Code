@@ -1,0 +1,143 @@
+.bodyDark{
+    background-color: hsl(0, 0%, 7%);
+    padding: 0;
+    margin: 0;
+
+}
+.formDark{
+    width: 1000px;
+    height: fit-content;
+    margin: 0 auto;
+    background-color: rgb(0, 0, 0);
+    box-sizing: border-box;
+    box-shadow: hsl(0, 0%, 1%) 0 0 20px 20px;
+    padding: 0 5rem;
+}
+.formDark h1,.formDark h2{
+    text-align: center;
+    margin-top: 0;
+    font-family:  Verdana, sans-serif,'Segoe UI', Tahoma, Geneva;
+    color: rgb(255, 255, 255);
+    font-size: 42px;
+    text-shadow: hsl(8, 100%, 93%) 5px 5px 10px;
+}
+.formDark h1{
+    margin-bottom: 80px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 72px;
+}
+.formDark p,.formDark span{
+    font-size: 40px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+.formDark input{
+    width: 2rem;
+    height: 2rem;
+    font-size: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 9px;
+}
+.formDark input:first-child
+{
+    width: 400px;
+    height: 2.5rem;
+    border-bottom-width: 3px;
+    border-top-width: 0;
+    border-left-width: 0;
+    border-right-width: 0;
+    outline: 0;
+    border-color: rgb(255, 255, 255);
+}
+.infoDark p{
+    font-size: 20px;
+    width: 96%;
+    height: 120px;
+    border-width: 3px;
+    border-style: ridge;
+    border-radius: 8px;
+    border-color: rgb(255, 255, 255);
+    overflow-y: scroll;
+    padding: 10px;
+}
+.formDark button{
+    width: 400px;
+    height: 100px;
+    border-width: 0;
+    border-radius: 10px;
+    background-color: hsl(14, 100%, 91%);
+    font-size: 70px;
+    margin-left: 14vw;
+    margin-right: 14vw;
+    margin-bottom: 100px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.formDark button:hover{
+    background-color: hsl(14, 94%, 94%);
+    transition: all 200ms ease-in-out;
+    cursor: pointer;
+}
+.gameDark{
+    margin: 0 auto;
+    width:  95vw;
+    height: 140vh;
+    background-color: hsl(0, 0%, 0%);
+    text-align: center;
+    display: none;
+}
+.gameDark .head{
+    height: fit-content;
+    padding-top: 20px;
+    font-size: 2rem;
+    color: hsl(207, 100%, 94%);
+    font-weight: 700;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.gameDark #irobot{
+    display: inline-block;
+
+    font-size: 62px;
+}
+.gameDark .table{
+    width: 470px;
+    height: 455px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+.gameDark .lin{
+    width: 150px;
+    height: 150px;
+    border-width: 1.7px;
+    border-style: solid;
+    border-color: rgb(255, 255, 255);
+}
+.gameDark .score{
+    font-size: 2rem;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    font-weight: bold;
+}
+.gameDark #ysp{
+    color: hsl(115, 100%, 90%);
+}
+.gameDark #isp{
+    color: hsl(0, 100%, 89%);
+}
+.gameDark #land1, .gameDark #land4, .gameDark #land7
+{
+    border-left: 0;
+}
+.gameDark #land1, .gameDark #land2, .gameDark #land3
+{
+    border-top: 0;
+}
+.gameDark #land3, .gameDark #land6, .gameDark #land9
+{
+    border-right: 0;
+}
+.gameDark #land7, .gameDark #land8, .gameDark #land9
+{
+    border-bottom: 0;
+}

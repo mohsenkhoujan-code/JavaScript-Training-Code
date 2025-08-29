@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button {
+            font-size: 30px;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            margin: 10px;
+            background-color: #716bd5;
+        }
+
+        button:hover {
+            background-color: #7b76d6;
+        }
+
+        .parent {
+            width: 800px;
+            height: 600px;
+            margin: auto;
+            border: rgb(43, 42, 42) solid 6px;
+            background-color: #f1dc89;
+        }
+
+        .control {
+            width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        #ball {
+            display: inline-block;
+            width: 18px;
+            height: 18px;
+            background-image: linear-gradient(to bottom right, rgb(78, 67, 239), rgb(15, 8, 109));
+            border: rgb(15, 8, 109) ridge 6px;
+            position: relative;
+            display: inline-block;
+            top: 5;
+            left: 5;
+        }
+        .parent p{
+            font-size: 100px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-style: oblique;
+            margin-top: 25%;
+            text-align: center;
+            visibility: hidden;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="control">
+        <button id="up">Up</button><br>
+        <button id="left">Left</button><button id="right">Right</button><br>
+        <button id="down">Down</button><br>
+    </div>
+
+    <div class="parent" id="pr">
+        <span id="ball"></span>
+        <p id="msg">Game Over</p>
+        </div>
+    </div>
+    <script src="wallstack.js"></script>
+</body>
+
+</html>
